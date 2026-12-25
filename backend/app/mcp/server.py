@@ -27,3 +27,7 @@ async def extract_and_validate(text: str) -> dict:
         "sample": sample.model_dump(),
         "validation": validation.model_dump(),
     }
+
+
+if __name__ == "__main__":
+    mcp.run(transport="stdio")
