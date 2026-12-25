@@ -1,5 +1,7 @@
 # 🧬 BioSample AI Gateway
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/mokooli/biosample-ai-gateway)](https://m8ven.ai/mcp/mokooli/biosample-ai-gateway?s=readme&mp=tqlz40.eqGuePVffwDSoMSe9VTiCw)
+
 **دروازه هوشمند نمونه‌های زیستی با MCP و LLM**
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?style=for-the-badge&logo=python)
