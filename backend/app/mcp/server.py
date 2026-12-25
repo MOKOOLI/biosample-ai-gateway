@@ -12,7 +12,7 @@ mcp = FastMCP("BioSample Gateway")
         readOnlyHint=True,
         destructiveHint=False,
         idempotentHint=True,
-        openWorldHint=False,
+        openWorldHint=True,
     )
 )
 async def extract_and_validate(text: str) -> dict:
