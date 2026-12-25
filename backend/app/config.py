@@ -6,7 +6,7 @@ class Settings(BaseSettings):
     app_name: str = "BioSample AI Gateway"
     debug: bool = False
 
-    database_url: str = "postgresql+asyncpg://postgres:${POSTGRES_PASSWORD}@localhost:5433/biosample"
+    database_url: str = ""
     redis_url: str = "redis://localhost:6380/0"
 
     biosamples_base_url: str = "https://www.ebi.ac.uk/biosamples"
