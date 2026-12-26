@@ -1,12 +1,17 @@
+from pathlib import Path
+
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 class Settings(BaseSettings):
-    model_config = SettingsConfigDict(env_file=".env", extra="ignore")
+    model_config = SettingsConfigDict(
+        env_file=Path(__file__).resolve().parents[2] / ".env",
+        extra="ignore",
+    )
 
     app_name: str = "BioSample AI Gateway"
-    debug: bool = True
+    debug: bool = False
 
-    database_url: str = "postgresql+asyncpg://postgres:postgres@localhost:5433/biosample"
+    database_url: str = ""
     redis_url: str = "redis://localhost:6380/0"
 
     biosamples_base_url: str = "https://www.ebi.ac.uk/biosamples"
