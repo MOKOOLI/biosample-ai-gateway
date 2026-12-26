@@ -14,7 +14,7 @@ instructor
 openai 
 ollama 
 fastembed 
-mcp 
+mcp>=1.30,<2
 pytest 
 pytest-asyncio 
 pytest-httpx 
