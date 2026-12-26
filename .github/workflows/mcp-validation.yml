@@ -8,6 +8,7 @@ on:
       - "backend/app/core/**"
       - "backend/app/models/**"
       - "backend/app/config.py"
+      - "backend/requirements.txt"
       - "backend/tests/**"
       - ".github/workflows/mcp-validation.yml"
   push:
@@ -37,10 +38,12 @@ jobs:
         with:
           python-version: "3.11"
           cache: pip
+          cache-dependency-path: requirements.txt
 
       - name: Install minimal MCP test dependencies
         run: |
           python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt --dry-run || true
           python -m pip install "mcp>=1.30,<2" pydantic pydantic-settings ollama pytest pytest-asyncio
 
       - name: Run MCP tool tests
