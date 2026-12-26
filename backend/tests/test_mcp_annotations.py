@@ -1,5 +1,4 @@
 import pytest
-from pydantic import BaseModel
 
 from app.models.schemas import SampleExtraction
 from app.core.validator import validate_sample
