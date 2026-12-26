@@ -1,0 +1,6 @@
+mcp
+pydantic
+pydantic-settings
+ollama
+pytest
+pytest-asyncio
