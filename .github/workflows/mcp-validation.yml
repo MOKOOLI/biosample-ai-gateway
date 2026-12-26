@@ -43,7 +43,6 @@ jobs:
       - name: Install minimal MCP test dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install -r requirements.txt --dry-run || true
           python -m pip install "mcp>=1.30,<2" pydantic pydantic-settings ollama pytest pytest-asyncio
 
       - name: Run MCP tool tests
